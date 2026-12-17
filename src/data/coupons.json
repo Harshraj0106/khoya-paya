@@ -1,0 +1,94 @@
+[
+  {
+    "code": "CHAI50",
+    "title": "₹50 off small finds",
+    "description": "Covers the platform chai.",
+    "kind": "flat",
+    "amount": 50,
+    "minOrder": 299,
+    "expiresInDays": 20,
+    "terms": [
+      "Works on any category.",
+      "One use per order."
+    ]
+  },
+  {
+    "code": "PEHLA200",
+    "title": "₹200 off your first claim",
+    "description": "A flat ₹200 off for starting your own lost and found.",
+    "kind": "flat",
+    "amount": 200,
+    "minOrder": 999,
+    "expiresInDays": 9,
+    "terms": [
+      "Order value is counted before the coupon.",
+      "Cannot be joined with another coupon."
+    ]
+  },
+  {
+    "code": "SLEEPER15",
+    "title": "15% off, up to ₹300",
+    "description": "For travellers who like a lower berth and a lower price.",
+    "kind": "percent",
+    "percent": 15,
+    "cap": 300,
+    "minOrder": 799,
+    "expiresInDays": 14,
+    "terms": [
+      "The discount stops growing at ₹300, which is an order of ₹2,000.",
+      "Paise are rounded down to the rupee."
+    ]
+  },
+  {
+    "code": "UPPER10",
+    "title": "10% off, up to ₹750",
+    "description": "Better than SLEEPER15 once the bag gets heavy.",
+    "kind": "percent",
+    "percent": 10,
+    "cap": 750,
+    "minOrder": 2500,
+    "expiresInDays": 30,
+    "terms": [
+      "The discount stops growing at ₹750, which is an order of ₹7,500.",
+      "Paise are rounded down to the rupee."
+    ]
+  },
+  {
+    "code": "TATKAL500",
+    "title": "₹500 off, going fast",
+    "description": "Booked late, saved anyway. Ends tomorrow night.",
+    "kind": "flat",
+    "amount": 500,
+    "minOrder": 4999,
+    "expiresInDays": 1,
+    "terms": [
+      "Valid until midnight on the last day.",
+      "Cannot be joined with another coupon."
+    ]
+  },
+  {
+    "code": "FIRSTAC1500",
+    "title": "₹1,500 off first class bags",
+    "description": "For when you are buying the typewriter and something to carry it in.",
+    "kind": "flat",
+    "amount": 1500,
+    "minOrder": 15000,
+    "expiresInDays": 45,
+    "terms": [
+      "Order value is counted before the coupon."
+    ]
+  },
+  {
+    "code": "MONSOON25",
+    "title": "25% off, up to ₹400",
+    "description": "Our rainy season special, mostly umbrellas.",
+    "kind": "percent",
+    "percent": 25,
+    "cap": 400,
+    "minOrder": 499,
+    "expiresInDays": -7,
+    "terms": [
+      "Ran during the rains only."
+    ]
+  }
+]

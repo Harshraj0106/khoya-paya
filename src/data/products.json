@@ -1,0 +1,433 @@
+[
+  {
+    "id": "suitcase",
+    "brand": "Bombay Trunk Co.",
+    "name": "Overnight leather suitcase",
+    "category": "carry",
+    "price": 4299,
+    "mrp": 6999,
+    "variantLabel": "Size",
+    "variants": [
+      {
+        "id": "cabin",
+        "name": "Cabin"
+      },
+      {
+        "id": "medium",
+        "name": "Medium"
+      },
+      {
+        "id": "large",
+        "name": "Large"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1623011096060-2cfeab2928d1",
+    "alt": "A brown leather suitcase",
+    "found": "on the luggage rack, night train to Jhansi"
+  },
+  {
+    "id": "backpack",
+    "brand": "Pagdandi",
+    "name": "Canvas day pack",
+    "category": "carry",
+    "price": 1899,
+    "mrp": 2999,
+    "variantLabel": "Colour",
+    "variants": [
+      {
+        "id": "moss",
+        "name": "Moss",
+        "hex": "#5B7A4B"
+      },
+      {
+        "id": "rust",
+        "name": "Rust",
+        "hex": "#B4532A"
+      },
+      {
+        "id": "navy",
+        "name": "Navy",
+        "hex": "#2B3F6B"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1557669246-38f5ebeb001c",
+    "alt": "A green backpack near a wall",
+    "found": "hanging off a window hook at Igatpuri"
+  },
+  {
+    "id": "umbrella",
+    "brand": "Chhatri House",
+    "name": "Long umbrella, barely opened",
+    "category": "carry",
+    "price": 349,
+    "mrp": 699,
+    "variantLabel": "Colour",
+    "variants": [
+      {
+        "id": "pink",
+        "name": "Pink",
+        "hex": "#E0678C"
+      },
+      {
+        "id": "black",
+        "name": "Black",
+        "hex": "#2A2A33"
+      },
+      {
+        "id": "yellow",
+        "name": "Yellow",
+        "hex": "#F2B705"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1523772721666-22ad3c3b6f90",
+    "alt": "An open pink umbrella",
+    "found": "waiting room, Ratnagiri, first day of monsoon"
+  },
+  {
+    "id": "flask",
+    "brand": "Garam",
+    "name": "Steel flask, still warm",
+    "category": "carry",
+    "price": 650,
+    "mrp": 999,
+    "variantLabel": "Size",
+    "variants": [
+      {
+        "id": "500-ml",
+        "name": "500 ml"
+      },
+      {
+        "id": "750-ml",
+        "name": "750 ml"
+      },
+      {
+        "id": "1-litre",
+        "name": "1 litre"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1602143407151-7111542de6e8",
+    "alt": "A green steel bottle on a white table",
+    "found": "under the side-lower berth, Kota"
+  },
+  {
+    "id": "sunglasses",
+    "brand": "Dhoop",
+    "name": "Black wayfarer sunglasses",
+    "category": "wear",
+    "price": 799,
+    "mrp": 1599,
+    "variantLabel": "Lens",
+    "variants": [
+      {
+        "id": "smoke",
+        "name": "Smoke",
+        "hex": "#3A3F4A"
+      },
+      {
+        "id": "brown",
+        "name": "Brown",
+        "hex": "#7A4B2A"
+      },
+      {
+        "id": "green",
+        "name": "Green",
+        "hex": "#3F6B4F"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1572635196237-14b3f281503f",
+    "alt": "Black wayfarer sunglasses",
+    "found": "on somebody's forehead until Madgaon"
+  },
+  {
+    "id": "watch",
+    "brand": "Samay & Sons",
+    "name": "Wind-up pocket watch",
+    "category": "wear",
+    "price": 3250,
+    "mrp": 4500,
+    "variantLabel": "Finish",
+    "variants": [
+      {
+        "id": "brass",
+        "name": "Brass",
+        "hex": "#C99A3B"
+      },
+      {
+        "id": "steel",
+        "name": "Steel",
+        "hex": "#A9B4C0"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1509048191080-d2984bad6ae5",
+    "alt": "A pocket watch reading five to four",
+    "found": "ticket counter, Agra. It was running late"
+  },
+  {
+    "id": "hat",
+    "brand": "Topiwala",
+    "name": "Brown felt fedora",
+    "category": "wear",
+    "price": 999,
+    "mrp": 1799,
+    "variantLabel": "Size",
+    "variants": [
+      {
+        "id": "s",
+        "name": "S"
+      },
+      {
+        "id": "m",
+        "name": "M"
+      },
+      {
+        "id": "l",
+        "name": "L"
+      },
+      {
+        "id": "xl",
+        "name": "XL"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1612215033154-0f12117b1de2",
+    "alt": "A brown fedora lying on patterned cloth",
+    "found": "blown off at the door near Lonavala"
+  },
+  {
+    "id": "shoe",
+    "brand": "Ek Pair",
+    "name": "One left shoe",
+    "category": "wear",
+    "price": 149,
+    "mrp": 1499,
+    "variantLabel": "Size",
+    "variants": [
+      {
+        "id": "uk-7",
+        "name": "UK 7"
+      },
+      {
+        "id": "uk-8",
+        "name": "UK 8"
+      },
+      {
+        "id": "uk-9",
+        "name": "UK 9"
+      },
+      {
+        "id": "uk-10",
+        "name": "UK 10"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1626947346165-4c2288dadc2a",
+    "alt": "A grey and brown suede lace-up shoe",
+    "found": "on the track side, Bhusawal. Right shoe still travelling"
+  },
+  {
+    "id": "typewriter",
+    "brand": "Remark",
+    "name": "Portable typewriter",
+    "category": "machines",
+    "price": 12499,
+    "mrp": 17999,
+    "variantLabel": "Keys",
+    "variants": [
+      {
+        "id": "english",
+        "name": "English"
+      },
+      {
+        "id": "hindi",
+        "name": "Hindi"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1583913836387-ab656f4e0457",
+    "alt": "A black and white typewriter on a white table",
+    "found": "first class, Howrah. Page one still in it"
+  },
+  {
+    "id": "turntable",
+    "brand": "Dhun",
+    "name": "Suitcase record player",
+    "category": "machines",
+    "price": 8999,
+    "mrp": 11999,
+    "variantLabel": "Colour",
+    "variants": [
+      {
+        "id": "blue",
+        "name": "Blue",
+        "hex": "#3F73B5"
+      },
+      {
+        "id": "red",
+        "name": "Red",
+        "hex": "#C2373A"
+      },
+      {
+        "id": "cream",
+        "name": "Cream",
+        "hex": "#E9DCC0"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1773062189964-75a471b19934",
+    "alt": "A blue record player with a record on it",
+    "found": "pantry car, Nagpur, mid-song"
+  },
+  {
+    "id": "radio",
+    "brand": "Akash",
+    "name": "Pocket transistor radio",
+    "category": "machines",
+    "price": 2499,
+    "mrp": 3299,
+    "variantLabel": "Colour",
+    "variants": [
+      {
+        "id": "yellow",
+        "name": "Yellow",
+        "hex": "#F2B705"
+      },
+      {
+        "id": "teal",
+        "name": "Teal",
+        "hex": "#2E8C8A"
+      },
+      {
+        "id": "grey",
+        "name": "Grey",
+        "hex": "#7D8794"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1703669059784-b40068f30c0c",
+    "alt": "A yellow radio on a white table",
+    "found": "general coach, Patna, cricket still on"
+  },
+  {
+    "id": "clock",
+    "brand": "Jaago",
+    "name": "Twin-bell alarm clock",
+    "category": "machines",
+    "price": 449,
+    "mrp": 899,
+    "variantLabel": "Colour",
+    "variants": [
+      {
+        "id": "red",
+        "name": "Red",
+        "hex": "#C2373A"
+      },
+      {
+        "id": "mint",
+        "name": "Mint",
+        "hex": "#74B79A"
+      },
+      {
+        "id": "white",
+        "name": "White",
+        "hex": "#F1F1EC"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1609775436218-78e51e5e61dd",
+    "alt": "A red and white alarm clock",
+    "found": "upper berth, Itarsi. Its owner slept through"
+  },
+  {
+    "id": "camera",
+    "brand": "Darpan",
+    "name": "35 mm film camera",
+    "category": "pastimes",
+    "price": 4999,
+    "mrp": 7499,
+    "variantLabel": "Lens",
+    "variants": [
+      {
+        "id": "35-mm",
+        "name": "35 mm"
+      },
+      {
+        "id": "50-mm",
+        "name": "50 mm"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1495121553079-4c61bcce1894",
+    "alt": "A black and silver vintage film camera",
+    "found": "viewpoint halt, Coonoor, 11 shots left"
+  },
+  {
+    "id": "ukulele",
+    "brand": "Taar",
+    "name": "Soprano ukulele",
+    "category": "pastimes",
+    "price": 1799,
+    "mrp": 2499,
+    "variantLabel": "Wood",
+    "variants": [
+      {
+        "id": "mahogany",
+        "name": "Mahogany",
+        "hex": "#8A4B2D"
+      },
+      {
+        "id": "koa",
+        "name": "Koa",
+        "hex": "#B97B3F"
+      },
+      {
+        "id": "maple",
+        "name": "Maple",
+        "hex": "#D9AE6E"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1556449895-a33c9dba33dd",
+    "alt": "A brown ukulele",
+    "found": "left behind by a whole college group, Karjat"
+  },
+  {
+    "id": "chess",
+    "brand": "Shatranj",
+    "name": "Folding wooden chess set",
+    "category": "pastimes",
+    "price": 1299,
+    "mrp": 1999,
+    "variantLabel": "Board",
+    "variants": [
+      {
+        "id": "10-inch",
+        "name": "10 inch"
+      },
+      {
+        "id": "12-inch",
+        "name": "12 inch"
+      },
+      {
+        "id": "14-inch",
+        "name": "14 inch"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1695480542225-bc22cac128d0",
+    "alt": "A wooden chess board with its pieces set out",
+    "found": "platform bench, Mughalsarai, white to move"
+  },
+  {
+    "id": "binoculars",
+    "brand": "Door Nazar",
+    "name": "Field binoculars",
+    "category": "pastimes",
+    "price": 2199,
+    "mrp": 3499,
+    "variantLabel": "Power",
+    "variants": [
+      {
+        "id": "8-×-30",
+        "name": "8 × 30"
+      },
+      {
+        "id": "10-×-42",
+        "name": "10 × 42"
+      }
+    ],
+    "photo": "https://images.unsplash.com/photo-1559780529-cd8d39cd23c1",
+    "alt": "A pair of brown binoculars",
+    "found": "forest halt, Dudhwa. No tiger reported"
+  }
+]
