@@ -54,6 +54,22 @@ const firstAddress: Address = {
   state: 'Uttar Pradesh',
 }
 
+/** Storage can be edited, half-written or from an older build. Keep what makes sense. */
+function tidy(saved: Partial<Shop>): Partial<Shop> {
+  const { lines, wished, addresses, ...rest } = saved
+  const good = Array.isArray(lines)
+    ? lines
+        .filter((l) => l?.id && l.productId && l.variantId)
+        .map((l) => ({ ...l, qty: clamp(l.qty) }))
+    : []
+  return {
+    ...rest,
+    lines: good,
+    wished: Array.isArray(wished) ? wished : [],
+    addresses: Array.isArray(addresses) && addresses.length ? addresses : [firstAddress],
+  }
+}
+
 export const useShop = create<Shop>()(
   persist(
     (set, get) => ({
@@ -128,7 +144,11 @@ export const useShop = create<Shop>()(
       placeOrder: (order, lastPay) => set({ order, lastPay, lines: [], coupon: null }),
       emptyBag: () => set({ lines: [], coupon: null }),
     }),
-    { name: 'khoya-paya', version: 1 },
+    {
+      name: 'khoya-paya',
+      version: 1,
+      merge: (saved, fresh) => ({ ...fresh, ...tidy((saved ?? {}) as Partial<Shop>) }),
+    },
   ),
 )
 

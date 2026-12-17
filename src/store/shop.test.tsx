@@ -106,3 +106,21 @@ it('empties bag and coupon in the same step as the order', () => {
   shop().placeOrder({ id: 'KP-1' } as Order, { kind: 'cod', upi: 'id', card: '', bank: '' })
   expect(shop()).toMatchObject({ lines: [], coupon: null, order: { id: 'KP-1' } })
 })
+
+it.each([
+  ['null lines', { lines: null }],
+  ['a half-written line', { lines: [{ id: 'hat:m' }, null] }],
+  ['no state at all', undefined],
+])('survives %s in storage', async (_, state) => {
+  localStorage.setItem('khoya-paya', JSON.stringify({ state, version: 1 }))
+  await useShop.persist.rehydrate()
+  expect(shop().lines).toEqual([])
+  expect(shop().addresses).toHaveLength(1)
+})
+
+it('clamps a tampered quantity', async () => {
+  const line = { id: 'hat:m', productId: 'hat', variantId: 'm', qty: 9999 }
+  localStorage.setItem('khoya-paya', JSON.stringify({ state: { lines: [line] }, version: 1 }))
+  await useShop.persist.rehydrate()
+  expect(shop().lines[0]?.qty).toBe(MAX_QTY)
+})
