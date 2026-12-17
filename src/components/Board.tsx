@@ -10,7 +10,7 @@ interface Props {
 export const Board = ({ hindi, title, className }: Props) => (
   <h1
     className={cx(
-      'inline-flex flex-wrap items-baseline gap-x-4 rounded-tag border-[3px] border-ink bg-board px-5 pt-2.5 pb-1.5 font-sign text-head sm:text-board',
+      'inline-flex flex-wrap items-baseline gap-x-4 rounded-tag border-[3px] border-ink bg-board px-5 pt-2.5 pb-1.5 font-sign text-head sm:text-plate',
       className,
     )}
   >

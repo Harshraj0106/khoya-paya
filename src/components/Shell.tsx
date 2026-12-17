@@ -49,7 +49,7 @@ export function Shell() {
       <Toasts />
       <FlyingTickets />
       <Footer />
-      <ScrollRestoration getKey={(l) => l.pathname} />
+      <ScrollRestoration />
     </div>
   )
 }
