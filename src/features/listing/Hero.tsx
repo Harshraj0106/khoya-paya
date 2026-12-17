@@ -68,7 +68,7 @@ export const Hero = () => (
           </p>
           <p className="text-[clamp(2rem,4.4vw,4rem)] leading-none">Khoya Paya</p>
           <p className="narrow mt-2 border-t-[3px] border-ink pt-1.5 font-sans text-note font-semibold">
-            Height above mean sea level 260 m, umbrellas stacked to 263 m
+            Mean sea level 260 m, umbrellas to 263 m
           </p>
         </div>
         <div className="mx-auto flex h-24 w-3/4 justify-between sm:h-28">

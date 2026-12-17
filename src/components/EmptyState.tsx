@@ -28,14 +28,16 @@ const EmptyRack = () => (
 
 interface Props {
   title: string
+  /** Use h1 when this is the whole screen. */
+  as?: 'h1' | 'h2'
   children: ReactNode
   action: ReactNode
 }
 
-export const EmptyState = ({ title, children, action }: Props) => (
+export const EmptyState = ({ title, as: Title = 'h2', children, action }: Props) => (
   <section className="mx-auto max-w-md px-4 py-12 text-center">
     <EmptyRack />
-    <h2 className="mt-6 font-sign text-head">{title}</h2>
+    <Title className="mt-6 font-sign text-head">{title}</Title>
     <p className="mt-2 mb-6 text-lead text-soft">{children}</p>
     {action}
   </section>

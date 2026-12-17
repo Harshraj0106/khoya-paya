@@ -58,16 +58,16 @@ export function Coupons() {
       <div className="mt-6 grid items-start gap-x-10 lg:grid-cols-[22rem_1fr]">
         <div className="lg:sticky lg:top-24">
           <CodeForm coupons={coupons} value={value} apply={apply} />
-          <p className="mt-4 px-1 text-soft">
+          <div className="mt-4 px-1 text-soft">
             Your bag is worth <b className="money text-ink">{rupees(value)}</b> before coupons. One
-            coupon per order.{' '}
+            coupon per order.
             <Link
               to="/bag"
-              className="font-semibold text-coach underline decoration-2 underline-offset-4"
+              className="flex min-h-11 w-fit items-center font-semibold text-coach underline decoration-2 underline-offset-4"
             >
               Back to bag
             </Link>
-          </p>
+          </div>
         </div>
 
         {status !== 'ready' ? (

@@ -68,7 +68,7 @@ export function Bag() {
             note={
               <a
                 href="#price"
-                className="inline-flex min-h-8 items-center text-note font-semibold text-coach underline underline-offset-4"
+                className="inline-flex min-h-11 items-center text-note font-semibold text-coach underline underline-offset-4"
               >
                 Price details
               </a>

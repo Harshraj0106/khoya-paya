@@ -24,6 +24,8 @@ export function BagLine({ item }: { item: BagItem }) {
     const gone = remove(id)
     if (!gone) return
     if (toWishlist) wish(product.id)
+    // The button they pressed is leaving with the row, so park focus somewhere sensible.
+    document.getElementById('main')?.focus({ preventScroll: true })
     toast(
       toWishlist ? `${product.name} is saved for later.` : `${product.name} is out of your bag.`,
       {

@@ -27,10 +27,12 @@ export function Shop() {
         <Filters view={view} set={set} />
 
         <div className="mt-5 mb-4 flex min-h-11 items-center justify-between gap-4">
-          <h2 id="shelf" role="status" className="font-sign text-title">
-            {loading
-              ? 'Opening the cloakroom'
-              : `${found.length} ${view.saved ? 'saved' : 'unclaimed'} ${found.length === 1 ? 'thing' : 'things'}`}
+          <h2 id="shelf" className="font-sign text-title">
+            <span role="status">
+              {loading
+                ? 'Opening the cloakroom'
+                : `${found.length} ${view.saved ? 'saved' : 'unclaimed'} ${found.length === 1 ? 'thing' : 'things'}`}
+            </span>
           </h2>
           {(view.cat || view.price || view.q || view.saved) && found.length > 0 && (
             <Button look="quiet" onClick={clear}>

@@ -25,6 +25,7 @@ export function Success() {
       <>
         <title>No order yet, Khoya Paya</title>
         <EmptyState
+          as="h1"
           title="No order to show yet"
           action={
             <Link to="/" className={buttonClass()}>

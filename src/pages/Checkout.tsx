@@ -111,7 +111,7 @@ export function Checkout() {
           <button
             onClick={() => setDetails(true)}
             aria-haspopup="dialog"
-            className="min-h-8 text-note font-semibold text-coach underline underline-offset-4"
+            className="min-h-11 text-note font-semibold text-coach underline underline-offset-4"
           >
             View order
           </button>

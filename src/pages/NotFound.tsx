@@ -6,6 +6,7 @@ export const NotFound = () => (
   <>
     <title>Page not found, Khoya Paya</title>
     <EmptyState
+      as="h1"
       title="Even we can't find this page"
       action={
         <Link to="/" className={buttonClass()}>

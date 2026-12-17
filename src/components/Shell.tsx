@@ -42,6 +42,7 @@ export function Shell() {
       >
         {status === 'failed' ? (
           <EmptyState
+            as="h1"
             title="The cloakroom is shut"
             action={<Button onClick={load}>Try again</Button>}
           >
