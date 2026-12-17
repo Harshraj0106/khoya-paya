@@ -3,7 +3,9 @@ import { Shell } from './components/Shell'
 import { Bag } from './pages/Bag'
 import { Checkout } from './pages/Checkout'
 import { Coupons } from './pages/Coupons'
+import { NotFound } from './pages/NotFound'
 import { Shop } from './pages/Shop'
+import { Success } from './pages/Success'
 
 const router = createBrowserRouter([
   {
@@ -13,6 +15,8 @@ const router = createBrowserRouter([
       { path: '/bag', element: <Bag /> },
       { path: '/coupons', element: <Coupons /> },
       { path: '/checkout', element: <Checkout /> },
+      { path: '/success', element: <Success /> },
+      { path: '*', element: <NotFound /> },
     ],
   },
 ])

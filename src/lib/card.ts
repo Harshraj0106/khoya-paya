@@ -5,7 +5,7 @@ export const digits = (s: string) => s.replace(/\D/g, '')
 /** Works on a half-typed number so the badge appears as soon as it can. */
 export function cardBrand(num: string): Brand | null {
   const n = digits(num)
-  if (/^4/.test(n)) return 'Visa'
+  if (n.startsWith('4')) return 'Visa'
   if (/^(60|65|81|82|508|353|356)/.test(n)) return 'RuPay'
   if (/^5[1-5]/.test(n)) return 'Mastercard'
   // The newer Mastercard range, 2221 to 2720.
