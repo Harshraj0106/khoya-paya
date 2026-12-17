@@ -25,8 +25,14 @@ const Punch = () => {
             className="absolute top-8 left-9 size-2.5 rounded-full"
             style={{ background: `var(--color-stock-${colour})` }}
             initial={{ x: 0, y: 0, opacity: 0 }}
-            animate={{ x, y: [0, -14, y], opacity: [0, 1, 1, 0] }}
-            transition={{ delay: 0.62, duration: 1.1, ease: 'easeIn' }}
+            animate={{ x, y, opacity: [0, 1, 1, 0] }}
+            transition={{
+              delay: 0.62,
+              duration: 0.9,
+              ease: 'easeIn',
+              x: { delay: 0.62, duration: 0.9, ease: 'easeOut' },
+              opacity: { delay: 0.62, duration: 0.9, times: [0, 0.05, 0.75, 1] },
+            }}
           />
         ))}
       <motion.svg
@@ -58,8 +64,13 @@ export const PunchedTicket = ({ children }: { children: ReactNode }) => {
   return (
     <motion.div
       initial={still ? false : { y: -50, rotate: -3, opacity: 0 }}
-      animate={{ y: [null, 0, 7, 0], rotate: 0, opacity: 1 }}
-      transition={{ duration: 0.75, times: [0, 0.6, 0.75, 1], ease: 'easeOut' }}
+      animate={{ y: [-50, 0, 7, 0], rotate: 0, opacity: 1 }}
+      transition={{
+        duration: 0.45,
+        ease: 'easeOut',
+        // The small dip is the punch pressing down on the ticket.
+        y: { duration: 0.75, times: [0, 0.6, 0.75, 1], ease: 'easeOut' },
+      }}
       className="ticket-cut relative overflow-hidden rounded-slip bg-stock-machines px-6 pt-7 pb-8 text-center sm:px-10"
     >
       <Punch />
