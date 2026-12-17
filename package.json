@@ -14,7 +14,7 @@
     "lint": "oxlint src e2e",
     "test": "vitest run",
     "test:watch": "vitest",
-    "e2e": "playwright test --project=flow",
+    "e2e": "playwright test --project=flow --project=sweep",
     "shots": "playwright test --project=shots",
     "format": "prettier --write src e2e"
   },
@@ -28,6 +28,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "1.63.0",
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/jest-dom": "^8.0.0",

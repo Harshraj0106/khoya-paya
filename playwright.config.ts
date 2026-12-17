@@ -6,6 +6,7 @@ export default defineConfig({
   use: { baseURL: 'http://localhost:4173', ...devices['Desktop Chrome'] },
   projects: [
     { name: 'flow', testMatch: 'flow.spec.ts' },
+    { name: 'sweep', testMatch: 'sweep.spec.ts' },
     { name: 'shots', testMatch: 'shots.spec.ts' },
   ],
   webServer: {
