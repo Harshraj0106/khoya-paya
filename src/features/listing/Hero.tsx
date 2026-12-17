@@ -16,7 +16,15 @@ const Coach = ({ x }: { x: number }) => (
     <path d="M34 32h24v24H34zM542 32h24v24h-24z" fill="var(--color-sky)" />
     <path d="M60 100h130v10H60zM410 100h130v10H410z" fill="var(--color-ink)" />
     {[88, 162, 438, 512].map((cx) => (
-      <circle key={cx} cx={cx} cy="112" r="13" fill="var(--color-ink)" stroke="var(--color-edge)" strokeWidth="4" />
+      <circle
+        key={cx}
+        cx={cx}
+        cy="112"
+        r="13"
+        fill="var(--color-ink)"
+        stroke="var(--color-edge)"
+        strokeWidth="4"
+      />
     ))}
     <path d="M594 90h14" stroke="var(--color-ink)" strokeWidth="7" />
   </g>

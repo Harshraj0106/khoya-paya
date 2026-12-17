@@ -18,9 +18,22 @@ describe('address', () => {
   })
 
   it('lists every empty field at once', () => {
-    const blank = { label: 'Home', name: '', phone: '', pincode: '', street: '', city: '', state: '' }
+    const blank = {
+      label: 'Home',
+      name: '',
+      phone: '',
+      pincode: '',
+      street: '',
+      city: '',
+      state: '',
+    }
     expect(Object.keys(addressErrors(blank))).toEqual([
-      'name', 'phone', 'pincode', 'street', 'city', 'state',
+      'name',
+      'phone',
+      'pincode',
+      'street',
+      'city',
+      'state',
     ])
   })
 })
@@ -42,7 +55,12 @@ describe('payIssue', () => {
   const now = new Date(2026, 11, 17)
   const pay = (p: Partial<PayForm>, payable = 1000) => payIssue({ ...emptyPay, ...p }, payable, now)
   const card = {
-    kind: 'card', card: 'new', number: '4111 1111 1111 1111', expiry: '12/28', cvv: '123', name: 'Asha Rao',
+    kind: 'card',
+    card: 'new',
+    number: '4111 1111 1111 1111',
+    expiry: '12/28',
+    cvv: '123',
+    name: 'Asha Rao',
   } as const
 
   it('lets a complete method through', () => {

@@ -9,7 +9,11 @@ interface Props {
 }
 
 export const Stepper = ({ qty, max, of, set }: Props) => (
-  <div role="group" aria-label={`Quantity of ${of}`} className="inline-flex items-center rounded-tag border-2 border-ink">
+  <div
+    role="group"
+    aria-label={`Quantity of ${of}`}
+    className="inline-flex items-center rounded-tag border-2 border-ink"
+  >
     <button
       aria-label="One less"
       disabled={qty <= 1}

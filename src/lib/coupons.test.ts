@@ -76,6 +76,6 @@ describe('checkCode', () => {
     expect(error('  ')).toMatch(/type a code/i)
     expect(error('NOPE')).toMatch(/don't have a coupon called NOPE/)
     expect(error('old')).toMatch(/OLD expired on/)
-    expect(error('PEHLA200', 759)).toBe('PEHLA200 needs an order of ₹999. You\'re ₹240 away.')
+    expect(error('PEHLA200', 759)).toBe("PEHLA200 needs an order of ₹999. You're ₹240 away.")
   })
 })

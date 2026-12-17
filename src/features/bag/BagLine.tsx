@@ -24,17 +24,22 @@ export function BagLine({ item }: { item: BagItem }) {
     const gone = remove(id)
     if (!gone) return
     if (toWishlist) wish(product.id)
-    toast(toWishlist ? `${product.name} is saved for later.` : `${product.name} is out of your bag.`, {
-      label: 'Undo',
-      run: () => {
-        restore(gone)
-        if (toWishlist && !wasSaved) toggleWish(product.id)
+    toast(
+      toWishlist ? `${product.name} is saved for later.` : `${product.name} is out of your bag.`,
+      {
+        label: 'Undo',
+        run: () => {
+          restore(gone)
+          if (toWishlist && !wasSaved) toggleWish(product.id)
+        },
       },
-    })
+    )
   }
 
   const switchTo = (to: string) => {
-    const twin = useShop.getState().lines.find((l) => l.productId === product.id && l.variantId === to)
+    const twin = useShop
+      .getState()
+      .lines.find((l) => l.productId === product.id && l.variantId === to)
     const name = product.variants.find((v) => v.id === to)!.name
     changeVariant(id, to)
     if (twin && twin.id !== id)
@@ -74,7 +79,12 @@ export function BagLine({ item }: { item: BagItem }) {
           </button>
         </div>
 
-        <button className={quiet} onClick={() => setOpen(true)} aria-haspopup="dialog" aria-expanded={open}>
+        <button
+          className={quiet}
+          onClick={() => setOpen(true)}
+          aria-haspopup="dialog"
+          aria-expanded={open}
+        >
           {product.variantLabel}: {variant.name}
           <span className="sr-only">, change</span>
           <Icon name="down" className="ml-1 inline size-3.5" />
@@ -102,7 +112,9 @@ export function BagLine({ item }: { item: BagItem }) {
             Move to wishlist
             <span className="sr-only">: {product.name}</span>
           </button>
-          {qty === MAX_QTY && <p className="text-note text-soft">{MAX_QTY} is the limit per item</p>}
+          {qty === MAX_QTY && (
+            <p className="text-note text-soft">{MAX_QTY} is the limit per item</p>
+          )}
         </div>
       </div>
 

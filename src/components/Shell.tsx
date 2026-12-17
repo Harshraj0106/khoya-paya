@@ -34,7 +34,12 @@ export function Shell() {
         Skip to content
       </a>
       <Header />
-      <main id="main" ref={main} tabIndex={-1} className="flex flex-1 flex-col outline-none focus-visible:shadow-none">
+      <main
+        id="main"
+        ref={main}
+        tabIndex={-1}
+        className="flex flex-1 flex-col outline-none focus-visible:shadow-none"
+      >
         {status === 'failed' ? (
           <EmptyState
             title="The cloakroom is shut"

@@ -22,7 +22,10 @@ describe('lines', () => {
     shop().add('hat', 'm')
     shop().add('hat', 'l')
     shop().add('hat', 'm')
-    expect(bag()).toEqual([['hat:m', 2], ['hat:l', 1]])
+    expect(bag()).toEqual([
+      ['hat:m', 2],
+      ['hat:l', 1],
+    ])
   })
 
   it('stays between one and the limit', () => {
@@ -40,7 +43,10 @@ describe('lines', () => {
     shop().add('hat', 'l')
     shop().setQty('hat:l', 2)
     shop().changeVariant('hat:m', 'l')
-    expect(bag()).toEqual([['hat:l', 3], ['clock:red', 1]])
+    expect(bag()).toEqual([
+      ['hat:l', 3],
+      ['clock:red', 1],
+    ])
   })
 
   it('undoes a removal in the same place, coupon included', () => {

@@ -15,12 +15,18 @@ describe('browse', () => {
   })
 
   it('puts every product in exactly one price band', () => {
-    const n = ['under-1000', '1000-2500', '2500-5000', 'over-5000'].map((price) => see({ price }).length)
+    const n = ['under-1000', '1000-2500', '2500-5000', 'over-5000'].map(
+      (price) => see({ price }).length,
+    )
     expect(n.reduce((a, b) => a + b)).toBe(all.length)
   })
 
   it('combines filters and searches names, brands, variants and where it was found', () => {
-    expect(see({ cat: 'wear', price: 'under-1000' }).map((p) => p.id)).toEqual(['sunglasses', 'hat', 'shoe'])
+    expect(see({ cat: 'wear', price: 'under-1000' }).map((p) => p.id)).toEqual([
+      'sunglasses',
+      'hat',
+      'shoe',
+    ])
     expect(see({ q: ' RAD yellow ' }).map((p) => p.id)).toEqual(['radio'])
     expect(see({ q: 'lonavala' }).map((p) => p.id)).toEqual(['hat'])
     expect(see({ q: 'submarine' })).toEqual([])

@@ -46,7 +46,11 @@ function Panel({ title, close, children }: PanelProps) {
           <h2 id={id} className="pt-1 font-sign text-title">
             {title}
           </h2>
-          <button className="grid size-11 place-items-center rounded-tag" aria-label="Close" onClick={close}>
+          <button
+            className="grid size-11 place-items-center rounded-tag"
+            aria-label="Close"
+            onClick={close}
+          >
             <Icon name="close" />
           </button>
         </div>

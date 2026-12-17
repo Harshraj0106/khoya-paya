@@ -13,8 +13,7 @@ export function couponIssue(c: Coupon, value: number, now = new Date()): Issue |
 
 /** Raw discount, ignoring whether the coupon is usable. */
 export function couponWorth(c: Coupon, value: number) {
-  const off =
-    c.kind === 'flat' ? c.amount : Math.min(Math.floor((value * c.percent) / 100), c.cap)
+  const off = c.kind === 'flat' ? c.amount : Math.min(Math.floor((value * c.percent) / 100), c.cap)
   return Math.min(off, value)
 }
 

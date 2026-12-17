@@ -20,7 +20,8 @@ export function flyToBag(el: Element, category: Category) {
   useFlights.setState((s) => ({ list: [...s.list, f] }))
 }
 
-const land = (id: number) => useFlights.setState((s) => ({ list: s.list.filter((f) => f.id !== id) }))
+const land = (id: number) =>
+  useFlights.setState((s) => ({ list: s.list.filter((f) => f.id !== id) }))
 
 export function FlyingTickets() {
   const list = useFlights((s) => s.list)

@@ -43,7 +43,8 @@ export function upiError(s: string) {
   const id = s.trim()
   if (!id) return 'Enter your UPI ID, like asha@okhdfc.'
   if (!id.includes('@')) return 'A UPI ID has an @ in the middle, like asha@okhdfc.'
-  if (/@.+\.\w+$/.test(id)) return 'That looks like an email. A UPI ID ends in a bank handle, like @okhdfc.'
+  if (/@.+\.\w+$/.test(id))
+    return 'That looks like an email. A UPI ID ends in a bank handle, like @okhdfc.'
   if (!/^[a-z\d._-]{2,}@[a-z][a-z\d]+$/i.test(id))
     return 'Check both sides of the @. It should look like asha@okhdfc.'
   return null

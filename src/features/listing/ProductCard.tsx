@@ -41,14 +41,19 @@ export function ProductCard({ product, eager }: { product: Product; eager?: bool
   const addToBag = (variantId: string) => {
     const variant = product.variants.find((v) => v.id === variantId)!
     if (add(id, variantId)) flyToBag(card.current!, category)
-    else toast(`You already have ${MAX_QTY} of ${name}, ${variant.name}. Leave some for the next passenger.`)
+    else
+      toast(
+        `You already have ${MAX_QTY} of ${name}, ${variant.name}. Leave some for the next passenger.`,
+      )
     close()
   }
 
   return (
     <li ref={card} className="group relative flex flex-col">
       <div className="relative">
-        <div className={`ticket-cut overflow-hidden rounded-t-slip [--cut:100%] ${stock[category]}`}>
+        <div
+          className={`ticket-cut overflow-hidden rounded-t-slip [--cut:100%] ${stock[category]}`}
+        >
           {/* Swipe on touch, slide on hover. Same two frames, same markup. */}
           <div
             tabIndex={-1}
@@ -73,7 +78,11 @@ export function ProductCard({ product, eager }: { product: Product; eager?: bool
           onClick={() => toggleWish(id)}
           className="absolute top-1 right-1 grid size-11 place-items-center rounded-full"
         >
-          <motion.span key={String(saved)} initial={{ scale: saved ? 0.6 : 1 }} animate={{ scale: 1 }}>
+          <motion.span
+            key={String(saved)}
+            initial={{ scale: saved ? 0.6 : 1 }}
+            animate={{ scale: 1 }}
+          >
             <Icon name="heart" className="size-6" fill={saved ? 'var(--color-signal)' : '#fff'} />
           </motion.span>
         </button>

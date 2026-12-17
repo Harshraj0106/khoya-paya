@@ -3,7 +3,15 @@ import { cx } from '@/lib/cx'
 import { rupees } from '@/lib/money'
 import type { Totals } from '@/lib/pricing'
 
-const Row = ({ name, children, good }: { name: ReactNode; children: ReactNode; good?: boolean }) => (
+const Row = ({
+  name,
+  children,
+  good,
+}: {
+  name: ReactNode
+  children: ReactNode
+  good?: boolean
+}) => (
   <div className="flex items-baseline justify-between gap-4 py-1">
     <dt>{name}</dt>
     <dd className={cx('money font-semibold', good && 'text-go')}>{children}</dd>

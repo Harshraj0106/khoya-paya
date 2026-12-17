@@ -37,7 +37,10 @@ export const Filters = ({ view, set }: Props) => (
     <div className="grid grid-cols-2 gap-2 sm:grid-cols-[1fr_auto_auto]">
       <label className="relative col-span-2 block sm:col-span-1">
         <span className="sr-only">Search lost items</span>
-        <Icon name="search" className="pointer-events-none absolute top-3 left-3 size-5 text-soft" />
+        <Icon
+          name="search"
+          className="pointer-events-none absolute top-3 left-3 size-5 text-soft"
+        />
         <input
           type="search"
           value={view.q}

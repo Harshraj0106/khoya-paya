@@ -4,8 +4,19 @@ import type { ReactNode } from 'react'
 const EmptyRack = () => (
   <svg viewBox="0 0 320 170" className="mx-auto w-full max-w-80" aria-hidden>
     <path d="M30 30v34M290 30v34" stroke="var(--color-ink)" strokeWidth="8" />
-    <path d="M14 62h292M22 78h276" stroke="var(--color-ink)" strokeWidth="7" strokeLinecap="round" />
-    <path d="M62 78v16q0 9 9 9M248 78v16q0 9 9 9" fill="none" stroke="var(--color-ink)" strokeWidth="5" strokeLinecap="round" />
+    <path
+      d="M14 62h292M22 78h276"
+      stroke="var(--color-ink)"
+      strokeWidth="7"
+      strokeLinecap="round"
+    />
+    <path
+      d="M62 78v16q0 9 9 9M248 78v16q0 9 9 9"
+      fill="none"
+      stroke="var(--color-ink)"
+      strokeWidth="5"
+      strokeLinecap="round"
+    />
     <g className="origin-[160px_78px] animate-[sway_3.5s_ease-in-out_infinite_alternate]">
       <path d="M160 78v26" stroke="var(--color-ink)" strokeWidth="3" />
       <path d="M142 104h36l10 12v44h-56v-44z" fill="var(--color-stock-wear)" />

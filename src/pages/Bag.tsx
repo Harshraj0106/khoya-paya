@@ -66,7 +66,10 @@ export function Bag() {
           <ActionBar
             payable={totals.payable}
             note={
-              <a href="#price" className="inline-flex min-h-8 items-center text-note font-semibold text-coach underline underline-offset-4">
+              <a
+                href="#price"
+                className="inline-flex min-h-8 items-center text-note font-semibold text-coach underline underline-offset-4"
+              >
                 Price details
               </a>
             }

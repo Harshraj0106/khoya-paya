@@ -19,7 +19,11 @@ const off = (p: Product) => 1 - p.price / p.mrp
 export const sorts = [
   { id: '', name: 'As found' },
   { id: 'price-up', name: 'Price, low to high', by: (a: Product, b: Product) => a.price - b.price },
-  { id: 'price-down', name: 'Price, high to low', by: (a: Product, b: Product) => b.price - a.price },
+  {
+    id: 'price-down',
+    name: 'Price, high to low',
+    by: (a: Product, b: Product) => b.price - a.price,
+  },
   { id: 'discount', name: 'Biggest discount', by: (a: Product, b: Product) => off(b) - off(a) },
 ]
 

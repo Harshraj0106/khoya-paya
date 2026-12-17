@@ -123,6 +123,14 @@
       no-repeat;
 }
 
+/* Same bites, top and bottom, for tickets that tear sideways. --cut is the distance from the left. */
+@utility ticket-cut-x {
+  --r: 9px;
+  mask:
+    radial-gradient(circle var(--r) at var(--cut) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+    radial-gradient(circle var(--r) at var(--cut) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
+}
+
 /* Torn-off edge along the bottom of paper slips. */
 @utility slip-edge {
   mask:

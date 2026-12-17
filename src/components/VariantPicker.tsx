@@ -71,7 +71,11 @@ export function VariantPicker({ open, close, popoverClass, ...form }: Props) {
 
   if (wide)
     return open ? (
-      <Popover label={`Choose ${form.product.variantLabel.toLowerCase()} for ${title}`} close={close} className={popoverClass}>
+      <Popover
+        label={`Choose ${form.product.variantLabel.toLowerCase()} for ${title}`}
+        close={close}
+        className={popoverClass}
+      >
         <VariantForm {...form} />
       </Popover>
     ) : null

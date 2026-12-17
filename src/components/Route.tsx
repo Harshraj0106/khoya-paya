@@ -19,7 +19,11 @@ export function Route({ at }: { at: (typeof stops)[number] }) {
           <span
             className={cx(
               'relative mx-auto mb-1 block size-[22px] rounded-full border-4',
-              i === here ? 'border-ink bg-board' : i < here ? 'border-ink bg-white' : 'border-line bg-white',
+              i === here
+                ? 'border-ink bg-board'
+                : i < here
+                  ? 'border-ink bg-white'
+                  : 'border-line bg-white',
             )}
           />
           <span className={i === here ? 'font-bold' : 'text-soft max-sm:sr-only'}>{s}</span>
