@@ -1,11 +1,12 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { Link, useLocation } from 'react-router-dom'
 import { useShop } from '@/store/shop'
+import { useBag } from '@/store/useBag'
 import { Icon } from './icons'
 
 const Logo = () => (
-  <Link to="/" className="group block" aria-label="Khoya Paya, back to the shop">
-    <span className="relative z-10 flex items-baseline gap-2 rounded-tag border-[2.5px] border-ink bg-board px-2.5 pt-1.5 pb-0.5 font-sign text-title leading-none whitespace-nowrap sm:text-[1.625rem]">
+  <Link to="/" className="flex min-h-11 items-center" aria-label="Khoya Paya, back to the shop">
+    <span className="flex items-baseline gap-2 rounded-tag border-[2.5px] border-ink bg-board px-2.5 pt-1.5 pb-0.5 font-sign text-title leading-none whitespace-nowrap sm:text-[1.625rem]">
       <span lang="hi">खोया पाया</span>
       <span className="hidden min-[480px]:inline">Khoya Paya</span>
     </span>
@@ -32,7 +33,10 @@ const iconLink = 'relative grid size-11 place-items-center rounded-tag hover:bg-
 
 export function Header() {
   const calm = useLocation().pathname === '/checkout'
-  const count = useShop((s) => s.lines.reduce((n, l) => n + l.qty, 0))
+  const { status, totals } = useBag()
+  const remembered = useShop((s) => s.lines.reduce((n, l) => n + l.qty, 0))
+  // Trust what was saved until the catalogue is in, then count only what can really be bought.
+  const count = status === 'ready' ? totals.count : remembered
   const wished = useShop((s) => s.wished.length)
   const things = `${count} ${count === 1 ? 'item' : 'items'}`
 
