@@ -51,6 +51,14 @@
   --ease-brake: cubic-bezier(0.16, 1, 0.3, 1);
   --animate-shimmer: shimmer 1.4s linear infinite;
 
+  @keyframes sway {
+    from {
+      rotate: -5deg;
+    }
+    to {
+      rotate: 5deg;
+    }
+  }
   @keyframes shimmer {
     to {
       background-position: -200% 0;
@@ -91,6 +99,16 @@
 @utility money {
   font-variant-numeric: tabular-nums lining-nums;
   white-space: nowrap;
+}
+
+/* A screen with a fixed action bar marks it, and toasts and page padding make room. */
+:root:has([data-bar]) {
+  --bar: 5.25rem;
+}
+@media (width >= 64rem) {
+  :root:has([data-bar]) {
+    --bar: 0px;
+  }
 }
 
 /* Half-moon bites on both edges, like a card ticket. --cut is how far down they sit. */
