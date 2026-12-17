@@ -20,6 +20,11 @@ function Panel({ title, close, children }: PanelProps) {
     return () => void (document.body.style.overflow = '')
   }, [])
 
+  // When the content is swapped (list to form), focus would otherwise fall out of the dialog.
+  useEffect(() => {
+    if (!box.current?.contains(document.activeElement)) box.current?.focus()
+  }, [title])
+
   return (
     // Stops above the footer, which has to stay visible even here.
     <motion.div

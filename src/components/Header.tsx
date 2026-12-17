@@ -5,7 +5,7 @@ import { Icon } from './icons'
 
 const Logo = () => (
   <Link to="/" className="group block" aria-label="Khoya Paya, back to the shop">
-    <span className="relative z-10 flex items-baseline gap-2 rounded-tag border-[2.5px] border-ink bg-board px-2.5 pt-1.5 pb-0.5 font-sign text-title leading-none sm:text-[1.625rem]">
+    <span className="relative z-10 flex items-baseline gap-2 rounded-tag border-[2.5px] border-ink bg-board px-2.5 pt-1.5 pb-0.5 font-sign text-title leading-none whitespace-nowrap sm:text-[1.625rem]">
       <span lang="hi">खोया पाया</span>
       <span className="hidden min-[480px]:inline">Khoya Paya</span>
     </span>
@@ -42,7 +42,7 @@ export function Header() {
         <Logo />
         {calm ? (
           <p className="flex items-center gap-2 text-note font-semibold text-go">
-            <Icon name="lock" /> Demo checkout, no money moves
+            <Icon name="lock" /> Demo, no money moves
           </p>
         ) : (
           <nav aria-label="Saved items and bag" className="flex items-center gap-1">

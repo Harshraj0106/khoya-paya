@@ -4,7 +4,7 @@ import { slotDays, windows, type Slot } from '@/lib/order'
 import { Section } from './Section'
 
 export const SlotSection = ({ slot, set }: { slot: Slot; set: (s: Slot) => void }) => (
-  <Section title="When">
+  <Section title="Delivery slot">
     <fieldset>
       <legend className="sr-only">Delivery day</legend>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
