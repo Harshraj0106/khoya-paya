@@ -1,0 +1,124 @@
+@import 'tailwindcss';
+@import '@fontsource/yatra-one/400.css';
+@import '@fontsource-variable/anek-latin/wdth.css';
+
+@theme {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-board: #ffc814;
+  --color-ink: #17233b;
+  --color-soft: #4b5a73;
+  --color-coach: #1b4f91;
+  --color-coach-deep: #123a6e;
+  --color-sky: #c5deec;
+  --color-paper: #f3f7fa;
+  --color-line: #c9d6e0;
+  --color-edge: #73839a;
+  --color-signal: #b3131b;
+  --color-go: #0b6140;
+  --color-go-wash: #dff1e6;
+  --color-stock-carry: #c5deec;
+  --color-stock-wear: #f7bfcb;
+  --color-stock-machines: #aedcc0;
+  --color-stock-pastimes: #ffbe85;
+
+  --font-sign: 'Yatra One', 'Anek Latin Variable', sans-serif;
+  --font-sans: 'Anek Latin Variable', system-ui, sans-serif;
+
+  --text-*: initial;
+  --text-note: 0.8125rem;
+  --text-note--line-height: 1.4;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5;
+  --text-lead: 1.125rem;
+  --text-lead--line-height: 1.5;
+  --text-title: 1.375rem;
+  --text-title--line-height: 1.2;
+  --text-head: 1.875rem;
+  --text-head--line-height: 1.12;
+  --text-board: 2.75rem;
+  --text-board--line-height: 1.05;
+  --text-sign: clamp(3.25rem, 7.4vw, 6.75rem);
+  --text-sign--line-height: 0.95;
+
+  --radius-*: initial;
+  --radius-tag: 6px;
+  --radius-slip: 10px;
+  --radius-full: 999px;
+
+  --ease-brake: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-shimmer: shimmer 1.4s linear infinite;
+
+  @keyframes shimmer {
+    to {
+      background-position: -200% 0;
+    }
+  }
+}
+
+:root {
+  --foot: calc(2.25rem + env(safe-area-inset-bottom));
+}
+
+@layer base {
+  html {
+    scroll-padding: 6rem 0 12rem;
+  }
+  body {
+    @apply bg-paper font-sans text-body text-ink antialiased;
+  }
+  /* One ring everywhere: coach blue with a white gap, so it reads on every ticket colour. */
+  :focus-visible {
+    outline: 3px solid var(--color-coach);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #fff;
+  }
+  button:not(:disabled),
+  label:has(input),
+  select {
+    cursor: pointer;
+  }
+}
+
+@utility narrow {
+  font-stretch: 80%;
+}
+@utility wide {
+  font-stretch: 108%;
+}
+@utility money {
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+}
+
+/* Half-moon bites on both edges, like a card ticket. --cut is how far down they sit. */
+@utility ticket-cut {
+  --r: 9px;
+  mask:
+    radial-gradient(circle var(--r) at 0 var(--cut, 50%), #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--r) at 100% var(--cut, 50%), #0000 98%, #000) right / 51% 100%
+      no-repeat;
+}
+
+/* Torn-off edge along the bottom of paper slips. */
+@utility slip-edge {
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 7px) no-repeat,
+    radial-gradient(circle 5px at 50% 0, #000 96%, #0000) bottom / 14px 8px repeat-x;
+}
+
+@utility skeleton {
+  background: linear-gradient(90deg, #dfe8ee 25%, #eef4f7 50%, #dfe8ee 75%) 0 0 / 200% 100%;
+  animation: var(--animate-shimmer);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
