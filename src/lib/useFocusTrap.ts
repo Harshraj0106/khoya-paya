@@ -23,6 +23,7 @@ export function useFocusTrap(box: RefObject<HTMLElement | null>, close: () => vo
       }
       if (e.key !== 'Tab') return
       const all = stops()
+      if (!all.length) return e.preventDefault()
       const edge = e.shiftKey ? all[0] : all.at(-1)
       if (document.activeElement === edge) {
         e.preventDefault()
