@@ -8,7 +8,7 @@ An Indian railway platform, not a shopping app. The references are physical: the
 
 ## The one loud thing
 
-The nameboard. Yellow means "you are here" and is used for nothing else: the logo, the hero board, page titles, the current stop on the route line, and the focus of a selected choice. Everything around it stays flat and quiet. No shadows on cards, no gradients.
+The nameboard. Yellow means "you are here": the logo, the hero board, page titles and the current stop on the route line. Everything around it stays flat and quiet. No shadows on cards, no gradients.
 
 ## Colour
 
